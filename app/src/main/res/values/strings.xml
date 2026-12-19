@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">EventEase</string>
+    <string name="welcome">Welcome to EventEase</string>
+    <string name="college_name">College Event Registration</string>
+    <string name="events">Events</string>
+    <string name="register">Register</string>
+    <string name="about">About</string>
+    <string name="events_heading">Upcoming Events</string>
+    <string name="register_heading">Event Registration</string>
+    <string name="about_heading">About EventEase</string>
+
+    <string-array name="event_names">
+        <item>Technology Exhibition</item>
+        <item>Sports Festival</item>
+        <item>Cultural Night</item>
+    </string-array>
+</resources>

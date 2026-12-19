@@ -1,0 +1,12 @@
+
+<resources>
+    <color name="primary">#2457C5</color>
+    <color name="primary_dark">#173B89</color>
+    <color name="accent">#FF9800</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#171717</color>
+    <color name="background">#F5F7FC</color>
+    <color name="text_secondary">#757575</color>
+    <color name="success">#2E7D32</color>
+    <color name="error">#D32F2F</color>
+</resources>
